@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.0](https://github.com/neura-mobilis/website/compare/site-v0.3.0...site-v0.4.0) (2026-11-30)
+
+
+### Features
+
+* compact header with mobile menu and social preview images ([#10](https://github.com/neura-mobilis/website/issues/10)) ([bb11d4f](https://github.com/neura-mobilis/website/commit/bb11d4f68054156251c00c8607ab17bd5e9d1959))
+* new logo in the favicon, header and social images ([#11](https://github.com/neura-mobilis/website/issues/11)) ([4f2d958](https://github.com/neura-mobilis/website/commit/4f2d9582a26efde5d97ec9298dd39b48a1de0e2f))
+
 ## [0.3.0](https://github.com/neura-mobilis/website/compare/site-v0.2.0...site-v0.3.0) (2026-11-27)
 
 
