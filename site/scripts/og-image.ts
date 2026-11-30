@@ -25,7 +25,7 @@ const page = (headline: string) => `<!doctype html>
   .orb { position: absolute; right: -60px; top: 50%; translate: 0 -50%; width: 420px; height: 420px; border-radius: 50%;
     background: #2160c4; box-shadow: 0 0 0 40px rgb(80 140 255 / 0.12), 0 0 0 90px rgb(80 140 255 / 0.06), 0 0 160px 60px rgb(80 140 255 / 0.18); }
 </style></head><body>
-  <div class="brand"><svg width="48" height="48" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#2160c4"/><path d="M10 22V10l12 12V10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>${site.name}</div>
+  <div class="brand"><svg width="48" height="48" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#2160c4"/><g transform="translate(15.5 12.5) scale(.625)"><path d="M7 52C11 52 13 45 17 45C21 45 22 53 26.5 53C33 53 39 49 40.5 39C41.5 32 41.5 27 41.5 24" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="41.5" cy="12" r="6" fill="#fff"/></g></svg>${site.name}</div>
   <h1>${headline}</h1>
   <p class="domain">${domain}</p>
   <div class="orb"></div>
